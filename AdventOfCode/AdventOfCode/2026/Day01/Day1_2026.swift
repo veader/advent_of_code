@@ -25,12 +25,25 @@ struct Day1_2026: AdventDay {
 
     func partOne(input: String?) -> Any {
         let dict = parse(input)
-        let sorted = dict.sorted(by: { $0.value > $1.value }).map({ $0.key }).prefix(3)
-        return sorted.reduce(1, *)
+        return mostCommon(dict, count: 3)
     }
 
     func partTwo(input: String?) -> Any {
-        return 0
+        let dict = parse(input)
+        return leastCommon(dict, count: 3)
+    }
+
+
+    // MARK: -
+
+    private func mostCommon(_ dict: [Int: Int], count: Int) -> Int {
+        let sorted = dict.sorted(by: { $0.value > $1.value }).map({ $0.key }).prefix(count)
+        return sorted.reduce(1, *)
+    }
+
+    private func leastCommon(_ dict: [Int: Int], count: Int) -> Int {
+        let sorted = dict.sorted(by: { $0.value < $1.value }).map({ $0.key }).prefix(count)
+        return sorted.reduce(1, *)
     }
 }
 

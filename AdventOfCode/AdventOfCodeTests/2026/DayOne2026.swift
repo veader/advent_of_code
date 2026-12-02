@@ -51,5 +51,13 @@ struct DayOne2026 {
         #expect(answer == 206750750)
     }
 
+    @Test func testPartTwoWithSampleData() async throws {
+        let answer = try #require(day.partTwo(input: sampleInput) as? Int)
+        #expect(answer == 193050)
+    }
 
+    @Test func testPartTwo() async throws {
+        let answer = try await #require(day.run(part: 2) as? Int)
+        #expect(answer == 25145320)
+    }
 }
