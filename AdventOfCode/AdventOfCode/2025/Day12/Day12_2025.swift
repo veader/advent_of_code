@@ -54,12 +54,12 @@ struct Day12_2025: AdventDay {
     }
 
     func partOne(input: String?) -> Any {
-        let (shapes, regions) = parse(input)
+        let (_, _) = parse(input)
         return 0
     }
 
     func partTwo(input: String?) -> Any {
-        let (shapres, regions) = parse(input)
+        let (_, _) = parse(input)
         return 0
     }
 }
