@@ -11,7 +11,7 @@ struct Day2_2026: AdventDay {
     var year = 2026
     var dayNumber = 2
     var dayTitle = "Fulminating Farmland"
-    var stars = 1
+    var stars = 2
 
     /// color waypoints, in order
     let waypoints = "roygbv"
@@ -36,7 +36,32 @@ struct Day2_2026: AdventDay {
     }
 
     func partTwo(input: String?) -> Any {
-        return 0
+        var instructions = (input ?? "").trimmingCharacters(in: .whitespacesAndNewlines).charSplit()
+        var updatedInstructions: [String] = []
+        var distance = 0
+
+        let ring = DataRing(waypoints.charSplit())
+        while !instructions.isEmpty {
+            // determine the distance for each remaining
+            let remaining = Set(instructions)
+            let sorted = remaining.sorted(by: { (ring.distance(to: $0) ?? 0) > (ring.distance(to: $1) ?? 0) })
+            let max = sorted.first!
+
+            // adjust the ring
+            let d = ring.distance(to: max)!
+            ring.move(d)
+            distance += d
+
+            // remove this instruction
+            updatedInstructions.append(max)
+            let idx = instructions.firstIndex(of: max)!
+            instructions.remove(at: idx)
+        }
+
+        print("BEFORE: \(instructions)")
+        print("AFTER:  \(updatedInstructions)")
+
+        return distance
     }
 
     class DataRing<Element: Equatable> {
