@@ -1,5 +1,5 @@
 //
-//  DayOne2026.swift
+//  DayOne2026Tests.swift
 //  AdventOfCodeTests
 //
 //  Created by Shawn Veader on 12/1/26.
@@ -7,7 +7,7 @@
 
 import Testing
 
-struct DayOne2026 {
+struct DayOne2026Tests {
 
     let day = Day1_2026()
     let sampleInput = """

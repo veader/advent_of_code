@@ -15,6 +15,7 @@ enum AdventYear: String, CaseIterable, Identifiable {
     case year2023 = "2023"
     case year2024 = "2024"
     case year2025 = "2025"
+    case year2026 = "2026"
 
     var id: AdventYear { self }
 
@@ -149,6 +150,11 @@ enum AdventYear: String, CaseIterable, Identifiable {
                 Day10_2025(),
                 Day11_2025(),
                 Day12_2025(),
+            ]
+        case .year2026:
+            return [
+                Day1_2026(),
+                Day2_2026(),
             ]
         }
     }

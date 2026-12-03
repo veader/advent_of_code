@@ -10,8 +10,8 @@ import Foundation
 struct Day1_2026: AdventDay {
     var year = 2026
     var dayNumber = 1
-    var dayTitle = "Secret Entrance"
-    var stars = 0
+    var dayTitle = "Dusty Shed"
+    var stars = 2
 
     func parse(_ input: String?) -> [Int: Int] {
         let nums = (input ?? "").lines().compactMap(Int.init)

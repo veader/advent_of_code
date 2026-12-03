@@ -9,7 +9,10 @@
 /* Begin PBXBuildFile section */
 		760401E030BF940C00401098 /* Day1_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 760401DF30BF940C00401098 /* Day1_2026.swift */; };
 		760401E130BF940C00401098 /* Day1_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 760401DF30BF940C00401098 /* Day1_2026.swift */; };
-		760401E630BF9D1300401098 /* DayOne2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 760401E530BF9D1300401098 /* DayOne2026.swift */; };
+		760401E630BF9D1300401098 /* DayOne2026Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 760401E530BF9D1300401098 /* DayOne2026Tests.swift */; };
+		760401EC30C0F82A00401098 /* DayTwo2026Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 760401EB30C0F82A00401098 /* DayTwo2026Tests.swift */; };
+		760401EE30C0F86C00401098 /* Day2_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 760401ED30C0F86C00401098 /* Day2_2026.swift */; };
+		760401EF30C0F86C00401098 /* Day2_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 760401ED30C0F86C00401098 /* Day2_2026.swift */; };
 		760638CE2D0E73D500C3B16A /* Day14_2024.swift in Sources */ = {isa = PBXBuildFile; fileRef = 760638CD2D0E73D500C3B16A /* Day14_2024.swift */; };
 		760638CF2D0E73D900C3B16A /* Day14_2024.swift in Sources */ = {isa = PBXBuildFile; fileRef = 760638CD2D0E73D500C3B16A /* Day14_2024.swift */; };
 		760638D12D0F708200C3B16A /* BathroomSimulator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 760638D02D0F708200C3B16A /* BathroomSimulator.swift */; };
@@ -581,7 +584,10 @@
 /* Begin PBXFileReference section */
 		760401DC30BF93FF00401098 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		760401DF30BF940C00401098 /* Day1_2026.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day1_2026.swift; sourceTree = "<group>"; };
-		760401E530BF9D1300401098 /* DayOne2026.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayOne2026.swift; sourceTree = "<group>"; };
+		760401E530BF9D1300401098 /* DayOne2026Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayOne2026Tests.swift; sourceTree = "<group>"; };
+		760401E830C0F57300401098 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		760401EB30C0F82A00401098 /* DayTwo2026Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayTwo2026Tests.swift; sourceTree = "<group>"; };
+		760401ED30C0F86C00401098 /* Day2_2026.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day2_2026.swift; sourceTree = "<group>"; };
 		760638CA2D0E73C600C3B16A /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		760638CD2D0E73D500C3B16A /* Day14_2024.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day14_2024.swift; sourceTree = "<group>"; };
 		760638D02D0F708200C3B16A /* BathroomSimulator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BathroomSimulator.swift; sourceTree = "<group>"; };
@@ -1055,6 +1061,7 @@
 			isa = PBXGroup;
 			children = (
 				760401E330BF947A00401098 /* Day01 */,
+				760401E730C0F56600401098 /* Day02 */,
 			);
 			path = 2026;
 			sourceTree = "<group>";
@@ -1071,9 +1078,19 @@
 		760401E430BF9D0000401098 /* 2026 */ = {
 			isa = PBXGroup;
 			children = (
-				760401E530BF9D1300401098 /* DayOne2026.swift */,
+				760401E530BF9D1300401098 /* DayOne2026Tests.swift */,
+				760401EB30C0F82A00401098 /* DayTwo2026Tests.swift */,
 			);
 			path = 2026;
+			sourceTree = "<group>";
+		};
+		760401E730C0F56600401098 /* Day02 */ = {
+			isa = PBXGroup;
+			children = (
+				760401E830C0F57300401098 /* README.md */,
+				760401ED30C0F86C00401098 /* Day2_2026.swift */,
+			);
+			path = Day02;
 			sourceTree = "<group>";
 		};
 		760638C92D0E73BF00C3B16A /* Day14 */ = {
@@ -2805,6 +2822,7 @@
 				C516C87A275959C60038AB8A /* Groceries.swift in Sources */,
 				76C14174293F543200795D93 /* DaySix2022.swift in Sources */,
 				760638F22D11B7E800C3B16A /* Vector.swift in Sources */,
+				760401EE30C0F86C00401098 /* Day2_2026.swift in Sources */,
 				760639102D15B7DE00C3B16A /* OnsenDesigns.swift in Sources */,
 				C516C84B2759587B0038AB8A /* ConwayCube.swift in Sources */,
 				76C1416A293E1F1100795D93 /* DayFive2022.swift in Sources */,
@@ -2970,7 +2988,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				760401E630BF9D1300401098 /* DayOne2026.swift in Sources */,
+				760401E630BF9D1300401098 /* DayOne2026Tests.swift in Sources */,
 				7675FA902D047FDC00ED1F41 /* Day7_2024.swift in Sources */,
 				7675FA9C2D056AFF00ED1F41 /* Day8_2024.swift in Sources */,
 				76C1418B2942D1A300795D93 /* DayEight2022Tests.swift in Sources */,
@@ -3108,6 +3126,7 @@
 				768B0D3E2B3B2EBC00273FAB /* DigMap.swift in Sources */,
 				C516C8422759587B0038AB8A /* ThreeDCoordinate.swift in Sources */,
 				76C185062EE22C5600393AF1 /* Day4_2025.swift in Sources */,
+				760401EF30C0F86C00401098 /* Day2_2026.swift in Sources */,
 				C516C87B275959C60038AB8A /* Groceries.swift in Sources */,
 				76DF23532D0D241F00C7C017 /* ClawMachine.swift in Sources */,
 				769B25372B1DA435008689CA /* Day4_2023.swift in Sources */,
@@ -3251,6 +3270,7 @@
 				C556EFA62757C9C9009B3078 /* AdventDayCell.swift in Sources */,
 				C516C7B527594C040038AB8A /* DayFive.swift in Sources */,
 				760638FE2D13EDD600C3B16A /* Chronoputer.swift in Sources */,
+				760401EC30C0F82A00401098 /* DayTwo2026Tests.swift in Sources */,
 				769B25652B23726C008689CA /* Day8_2023Tests.swift in Sources */,
 				765381802D17DF310015CD14 /* Day18_2024.swift in Sources */,
 				C57773D5276665A2006E5ADA /* DayTwelve2021.swift in Sources */,
