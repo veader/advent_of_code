@@ -20,6 +20,23 @@ struct DayFour2026Tests {
         ???
         """
 
+    let sampleInput2 = """
+        rro??
+        ?g
+        ?g???
+        ??r?????
+        ??g?
+        ??
+        yy?v?o
+        ???v
+        b?g??
+        ?y??v?or
+        ????r?o
+        ??
+        ?????
+        ?r??v?r
+        """
+
     @Test("Finding repeatable patterns", arguments: [
         ("rgbrgbrgbr", 3),
         ("?rv", 2),
@@ -52,10 +69,10 @@ struct DayFour2026Tests {
     }
 
 //    @Test func testPartTwoWithSampleData() async throws {
-//        let answer = try #require(day.partTwo(input: sampleInput) as? Int)
-//        #expect(answer == 193050)
+//        let answer = try #require(day.partTwo(input: sampleInput2) as? Int)
+//        #expect(answer == 16)
 //    }
-//
+
 //    @Test func testPartTwo() async throws {
 //        let answer = try await #require(day.run(part: 2) as? Int)
 //        #expect(answer == 25145320)

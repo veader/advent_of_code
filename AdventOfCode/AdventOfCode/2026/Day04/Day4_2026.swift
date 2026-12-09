@@ -55,6 +55,12 @@ struct Day4_2026: AdventDay {
     }
 
     func partTwo(input: String?) -> Any {
+        let lines = (input ?? "").lines().map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }
+        let totalInput = lines.joined()
+
+        // TODO: Redo algorithm simply looking at mod index across string
+//        let answer = findRepeatingPattern(totalInput.charSplit())
+//        return answer ?? 0
         return 0
     }
 
