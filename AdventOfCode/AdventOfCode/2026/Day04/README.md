@@ -41,3 +41,8 @@ So, in this example, the total number of instructions required to produce every 
 
 Figure out the fewest number of instructions required to reprint each barcode in the list. What is the total number of required instructions?
 
+Your puzzle answer was `8064`.
+
+---
+
+

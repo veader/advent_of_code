@@ -28,6 +28,13 @@ struct DayFour2026Tests {
         ("??b?????", 1),
         ("???", 1),
         ("vy", 2),
+        ("roygbv", 6),
+        ("?rr", 1),
+        ("???ro?o", 2),
+        ("???rr?", 1),
+        ("??b?bb", 1),
+        ("b?o?y??y", 3),
+        ("????robv", 4),
     ])
     func testFindingRepeatablePatterns(input: (String, Int)) async throws {
         let answer = day.findRepeatingPattern(input.0.charSplit())
@@ -41,9 +48,7 @@ struct DayFour2026Tests {
 
     @Test func testPartOne() async throws {
         let answer = try await #require(day.run(part: 1) as? Int)
-        #expect(answer == 8060)
-        // 7236 is too low
-        // 8060 is too low
+        #expect(answer == 8064)
     }
 
 //    @Test func testPartTwoWithSampleData() async throws {
