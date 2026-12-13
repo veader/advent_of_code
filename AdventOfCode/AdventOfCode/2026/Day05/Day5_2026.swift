@@ -12,7 +12,7 @@ struct Day5_2026: AdventDay {
     var year = 2026
     var dayNumber = 5
     var dayTitle = "Rhythmic Factory"
-    var stars = 1
+    var stars = 2
 
     enum MicrowaveInstruction: Equatable, CustomDebugStringConvertible {
         /// [A]
@@ -103,11 +103,15 @@ struct Day5_2026: AdventDay {
     }
 
     func partTwo(input: String?) -> Any {
-        return 0
+        let instructions = parse(input)
+        let answers = largeCombos(instructions: instructions)
+        return answers.reduce(0, +)
     }
 
-    internal func combinationValues(instructions: [MicrowaveInstruction], presses: Int) -> [Int: [MicrowaveInstruction]] {
-        var results: [Int: [MicrowaveInstruction]] = [:]
+    typealias MicrowaveInstructionHash = [Int: [MicrowaveInstruction]]
+
+    internal func combinationValues(instructions: [MicrowaveInstruction], presses: Int) -> MicrowaveInstructionHash {
+        var results: MicrowaveInstructionHash = [:]
 
         let combos = combinations(instructions: instructions, count: presses)
         for combo in combos {
@@ -150,5 +154,31 @@ struct Day5_2026: AdventDay {
         }
 
         return combinations
+    }
+
+    internal func largeCombos(instructions: [MicrowaveInstruction]) -> Set<Int> {
+        var results: Set<Int> = []
+        var loopValues: Set<Int> = [0]
+
+        while !loopValues.isEmpty {
+            var newValues: Set<Int> = []
+
+            for value in loopValues {
+                // display maxes out at 4
+                guard value < 10_000, !results.contains(value) else { continue }
+
+                // save this value, if we don't already have it
+                results.insert(value)
+
+                for i in instructions {
+                    let answer = i.apply(to: value)
+                    newValues.insert(answer)
+                }
+            }
+
+            loopValues = newValues
+        }
+
+        return results
     }
 }
