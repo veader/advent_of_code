@@ -19,6 +19,9 @@
 		7604020030C4D2EC00401098 /* Day4_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 760401FF30C4D2EC00401098 /* Day4_2026.swift */; };
 		7604020130C4D2EC00401098 /* Day4_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 760401FF30C4D2EC00401098 /* Day4_2026.swift */; };
 		7604020330C4D47300401098 /* DayFour2026Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7604020230C4D47300401098 /* DayFour2026Tests.swift */; };
+		7604020930CDF40100401098 /* Day5_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7604020830CDF40100401098 /* Day5_2026.swift */; };
+		7604020B30CE058300401098 /* DayFive2026Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7604020A30CE058300401098 /* DayFive2026Tests.swift */; };
+		7604020C30CE065E00401098 /* Day5_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7604020830CDF40100401098 /* Day5_2026.swift */; };
 		760638CE2D0E73D500C3B16A /* Day14_2024.swift in Sources */ = {isa = PBXBuildFile; fileRef = 760638CD2D0E73D500C3B16A /* Day14_2024.swift */; };
 		760638CF2D0E73D900C3B16A /* Day14_2024.swift in Sources */ = {isa = PBXBuildFile; fileRef = 760638CD2D0E73D500C3B16A /* Day14_2024.swift */; };
 		760638D12D0F708200C3B16A /* BathroomSimulator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 760638D02D0F708200C3B16A /* BathroomSimulator.swift */; };
@@ -600,6 +603,9 @@
 		760401FC30C3B74200401098 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		760401FF30C4D2EC00401098 /* Day4_2026.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day4_2026.swift; sourceTree = "<group>"; };
 		7604020230C4D47300401098 /* DayFour2026Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayFour2026Tests.swift; sourceTree = "<group>"; };
+		7604020530CDF3F300401098 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7604020830CDF40100401098 /* Day5_2026.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day5_2026.swift; sourceTree = "<group>"; };
+		7604020A30CE058300401098 /* DayFive2026Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayFive2026Tests.swift; sourceTree = "<group>"; };
 		760638CA2D0E73C600C3B16A /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		760638CD2D0E73D500C3B16A /* Day14_2024.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day14_2024.swift; sourceTree = "<group>"; };
 		760638D02D0F708200C3B16A /* BathroomSimulator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BathroomSimulator.swift; sourceTree = "<group>"; };
@@ -1076,6 +1082,7 @@
 				760401E730C0F56600401098 /* Day02 */,
 				760401F230C208E500401098 /* Day03 */,
 				760401FB30C3B72E00401098 /* Day04 */,
+				7604020430CDF3E600401098 /* Day05 */,
 			);
 			path = 2026;
 			sourceTree = "<group>";
@@ -1096,6 +1103,7 @@
 				760401EB30C0F82A00401098 /* DayTwo2026Tests.swift */,
 				760401F930C264DA00401098 /* DayThree2026Tests.swift */,
 				7604020230C4D47300401098 /* DayFour2026Tests.swift */,
+				7604020A30CE058300401098 /* DayFive2026Tests.swift */,
 			);
 			path = 2026;
 			sourceTree = "<group>";
@@ -1125,6 +1133,15 @@
 				760401FF30C4D2EC00401098 /* Day4_2026.swift */,
 			);
 			path = Day04;
+			sourceTree = "<group>";
+		};
+		7604020430CDF3E600401098 /* Day05 */ = {
+			isa = PBXGroup;
+			children = (
+				7604020530CDF3F300401098 /* README.md */,
+				7604020830CDF40100401098 /* Day5_2026.swift */,
+			);
+			path = Day05;
 			sourceTree = "<group>";
 		};
 		760638C92D0E73BF00C3B16A /* Day14 */ = {
@@ -2980,6 +2997,7 @@
 				7675FA832D032AA800ED1F41 /* Day6_2024.swift in Sources */,
 				76DF23422D0BE4A600C7C017 /* GardenPlots.swift in Sources */,
 				C516C869275959770038AB8A /* SatelliteImage.swift in Sources */,
+				7604020930CDF40100401098 /* Day5_2026.swift in Sources */,
 				C516C82E275958390038AB8A /* ClosedRangeWithGap.swift in Sources */,
 				769B25842B289E63008689CA /* Day12_2023.swift in Sources */,
 				769B255A2B21FD6A008689CA /* CamelCards.swift in Sources */,
@@ -3104,6 +3122,7 @@
 				769340CC2B31D1B50007B0CC /* CrucibleRoute.swift in Sources */,
 				76BA9CF42B1CBB0200D12FA3 /* Day3_2023.swift in Sources */,
 				760639012D13EFA400C3B16A /* Day17_2024Tests.swift in Sources */,
+				7604020B30CE058300401098 /* DayFive2026Tests.swift in Sources */,
 				76C1415D293B87CE00795D93 /* DayThree2022.swift in Sources */,
 				C516C8CC27610D670038AB8A /* DayEight2021.swift in Sources */,
 				76C14175293F543200795D93 /* DaySix2022.swift in Sources */,
@@ -3178,6 +3197,7 @@
 				76C1417E2940E15A00795D93 /* DaySeven2022Tests.swift in Sources */,
 				769B253E2B1EF672008689CA /* Almanac.swift in Sources */,
 				7675FAC42D0A308400ED1F41 /* Pebbles.swift in Sources */,
+				7604020C30CE065E00401098 /* Day5_2026.swift in Sources */,
 				C516C79C27594AF00038AB8A /* Forest.swift in Sources */,
 				76C14164293D305B00795D93 /* DayFour2022.swift in Sources */,
 				C516C805275956140038AB8A /* Ferry.swift in Sources */,
