@@ -201,6 +201,21 @@ class GridMap<Element> {
     }
 
 
+    // MARK: - Rotation/Mirror
+
+    /// Rotate the entire grid counter-clockwise
+    func rotatedLeft() -> GridMap<Element> {
+        let rotatedItems = xBounds.reversed().compactMap({ column(x: $0) })
+        return GridMap(items: rotatedItems)
+    }
+
+    /// Mirror the entire grid vertically
+    func mirror() -> GridMap<Element> {
+        let mirroredItems = Array(items.reversed())
+        return GridMap(items: mirroredItems)
+    }
+
+
     // MARK: - Print
 
     /// Print the size (width x height) of the grid.
@@ -259,6 +274,14 @@ class GridMap<Element> {
 }
 
 extension GridMap where Element: Equatable {
+
+    /// Return the coordinate for the given (equatable) item.
+    ///
+    /// - Note: will only return the first one if several exist in the grid
+    func coordinate(for item: Element) -> Coordinate? {
+        first(where: { $0 == item })
+    }
+
     /// Return the coordinates of the first item in the grid matching by the given closure.
     ///
     /// "Search" starts origin (0x0) and goes row by row.

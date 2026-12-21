@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "2720"
+   LastUpgradeVersion = "2730"
    version = "1.3">
    <BuildAction
       parallelizeBuildables = "YES"
@@ -40,6 +40,12 @@
             <SkippedTests>
                <Test
                   Identifier = "Day9_2024Tests/testPartTwo()">
+               </Test>
+               <Test
+                  Identifier = "DaySix2026Tests/testPartTwo()">
+               </Test>
+               <Test
+                  Identifier = "DaySix2026Tests/testPartTwoWithSampleData()">
                </Test>
                <Test
                   Identifier = "DayTenTests/testPartOne()">

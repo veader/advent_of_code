@@ -18,7 +18,6 @@ struct Day4_2026: AdventDay {
     ]
 
     func partOne(input: String?) -> Any {
-        var lookup: [String: Int] = [:]
         let lines = (input ?? "").lines().map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }
 
         return lines.reduce(into: 0) { result, line in

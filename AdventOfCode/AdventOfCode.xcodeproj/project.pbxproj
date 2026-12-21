@@ -1574,9 +1574,9 @@
 		769B257B2B2815EB008689CA /* Other */ = {
 			isa = PBXGroup;
 			children = (
+				76F722C52EEA5D38008BA120 /* GridLineTests.swift */,
 				769B257C2B2815F6008689CA /* GridMapTests.swift */,
 				7653818A2D1B46500015CD14 /* MazeTests.swift */,
-				76F722C52EEA5D38008BA120 /* GridLineTests.swift */,
 			);
 			path = Other;
 			sourceTree = "<group>";
@@ -2753,7 +2753,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1310;
-				LastUpgradeCheck = 2720;
+				LastUpgradeCheck = 2730;
 				TargetAttributes = {
 					C556EF632757B454009B3078 = {
 						CreatedOnToolsVersion = 13.1;

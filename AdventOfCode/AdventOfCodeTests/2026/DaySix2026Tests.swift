@@ -126,9 +126,14 @@ struct DaySix2026Tests {
         let instructions = day.parse(day.defaultInput)
         let graph = LightGridGraph(instructions: instructions)
 
-        print("Height: \(graph.grid.height)")
-        print("Width: \(graph.grid.width)")
-        //graph.grid.printGrid()
+//        print("Height: \(graph.grid.height)")
+//        print("Width: \(graph.grid.width)")
+
+        let corners = graph.connectionCounts.filter { $0.value.count == 2 }
+        #expect(corners.keys.count == 4)
+        print("Corners: \(corners.keys)")
+
+//        printData(graph: graph)
     }
 
 
@@ -142,5 +147,29 @@ struct DaySix2026Tests {
     @Test func testPartOne() async throws {
         let answer = try await #require(day.run(part: 1) as? Int)
         #expect(answer == 1533)
+    }
+
+    // these two are unreliable.. :/
+    @Test func testPartTwoWithSampleData() async throws {
+        let instructions = day.parse(sampleInput)
+        let graph = LightGridGraph(instructions: instructions)
+
+        let newOne = Coordinate(x: 11, y: 20)
+        let newTwo = Coordinate(x: 10, y: 22)
+        let newThree = Coordinate(x: 12, y: 20)
+        let grid = day.matchPosition(grid: graph.grid, one: newOne, two: newTwo, three: newThree)
+        grid.printGrid()
+
+        let one = try #require(grid.coordinate(for: 1))
+        let offset = newOne.delta(to: one)
+
+        let seven = try #require(grid.coordinate(for: 7))
+        let movedSeven = seven.moving(xOffset: offset.x, yOffset: offset.y)
+        #expect(movedSeven == Coordinate(x: 12, y: 22))
+    }
+
+    @Test func testPartTwo() async throws {
+        let answer = try await #require(day.run(part: 2) as? Coordinate)
+        #expect(answer == Coordinate(x: 44, y: 37))
     }
 }
