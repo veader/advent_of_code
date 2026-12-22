@@ -299,6 +299,11 @@
 		76C185142EE3168600393AF1 /* DayFive2025.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C185132EE3168600393AF1 /* DayFive2025.swift */; };
 		76C6810E30D5D39300F3DDC2 /* LightGridGraph.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C6810D30D5D39300F3DDC2 /* LightGridGraph.swift */; };
 		76C6810F30D5D39300F3DDC2 /* LightGridGraph.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C6810D30D5D39300F3DDC2 /* LightGridGraph.swift */; };
+		76C6817D30D8DB7500F3DDC2 /* Day7_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C6817C30D8DB7500F3DDC2 /* Day7_2026.swift */; };
+		76C6817E30D8DB7500F3DDC2 /* Day7_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C6817C30D8DB7500F3DDC2 /* Day7_2026.swift */; };
+		76C6818030D965A200F3DDC2 /* ShovelMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C6817F30D965A200F3DDC2 /* ShovelMap.swift */; };
+		76C6818130D965A200F3DDC2 /* ShovelMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C6817F30D965A200F3DDC2 /* ShovelMap.swift */; };
+		76C6818330D9AE9D00F3DDC2 /* DeySeven2026Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C6818230D9AE9D00F3DDC2 /* DeySeven2026Tests.swift */; };
 		76DF233D2D0BE0BF00C7C017 /* Day12_2024.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76DF233C2D0BE0BF00C7C017 /* Day12_2024.swift */; };
 		76DF233E2D0BE0BF00C7C017 /* Day12_2024.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76DF233C2D0BE0BF00C7C017 /* Day12_2024.swift */; };
 		76DF23402D0BE49900C7C017 /* Day12_2024Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76DF233F2D0BE49900C7C017 /* Day12_2024Tests.swift */; };
@@ -839,6 +844,10 @@
 		76C185102EE3136C00393AF1 /* Day5_2025.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day5_2025.swift; sourceTree = "<group>"; };
 		76C185132EE3168600393AF1 /* DayFive2025.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayFive2025.swift; sourceTree = "<group>"; };
 		76C6810D30D5D39300F3DDC2 /* LightGridGraph.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LightGridGraph.swift; sourceTree = "<group>"; };
+		76C6817930D8DB6D00F3DDC2 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		76C6817C30D8DB7500F3DDC2 /* Day7_2026.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day7_2026.swift; sourceTree = "<group>"; };
+		76C6817F30D965A200F3DDC2 /* ShovelMap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShovelMap.swift; sourceTree = "<group>"; };
+		76C6818230D9AE9D00F3DDC2 /* DeySeven2026Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeySeven2026Tests.swift; sourceTree = "<group>"; };
 		76DF23392D0BE0B200C7C017 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		76DF233C2D0BE0BF00C7C017 /* Day12_2024.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day12_2024.swift; sourceTree = "<group>"; };
 		76DF233F2D0BE49900C7C017 /* Day12_2024Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day12_2024Tests.swift; sourceTree = "<group>"; };
@@ -1093,6 +1102,7 @@
 				760401FB30C3B72E00401098 /* Day04 */,
 				7604020430CDF3E600401098 /* Day05 */,
 				7604020D30CFAF1F00401098 /* Day06 */,
+				76C6817830D8DB6000F3DDC2 /* Day07 */,
 			);
 			path = 2026;
 			sourceTree = "<group>";
@@ -1115,6 +1125,7 @@
 				7604020230C4D47300401098 /* DayFour2026Tests.swift */,
 				7604020A30CE058300401098 /* DayFive2026Tests.swift */,
 				7604021330CFB1DD00401098 /* DaySix2026Tests.swift */,
+				76C6818230D9AE9D00F3DDC2 /* DeySeven2026Tests.swift */,
 			);
 			path = 2026;
 			sourceTree = "<group>";
@@ -1932,6 +1943,16 @@
 				76C185102EE3136C00393AF1 /* Day5_2025.swift */,
 			);
 			path = Day05;
+			sourceTree = "<group>";
+		};
+		76C6817830D8DB6000F3DDC2 /* Day07 */ = {
+			isa = PBXGroup;
+			children = (
+				76C6817930D8DB6D00F3DDC2 /* README.md */,
+				76C6817C30D8DB7500F3DDC2 /* Day7_2026.swift */,
+				76C6817F30D965A200F3DDC2 /* ShovelMap.swift */,
+			);
+			path = Day07;
 			sourceTree = "<group>";
 		};
 		76DF23382D0BE0A700C7C017 /* Day12 */ = {
@@ -2872,6 +2893,7 @@
 				C516C89C275BC7A30038AB8A /* BingoBoard.swift in Sources */,
 				769340C82B316B6C0007B0CC /* Day17_2023.swift in Sources */,
 				C516C8412759587B0038AB8A /* ThreeDCoordinate.swift in Sources */,
+				76C6817E30D8DB7500F3DDC2 /* Day7_2026.swift in Sources */,
 				76AEDBD12EDFC4BF0034902A /* CombinationStep.swift in Sources */,
 				76AEDBE32EE0EF580034902A /* Day3_2025.swift in Sources */,
 				760401F730C2595A00401098 /* Day3_2026.swift in Sources */,
@@ -2948,6 +2970,7 @@
 				76C6810F30D5D39300F3DDC2 /* LightGridGraph.swift in Sources */,
 				C55F08672776C91500EEEFA2 /* DiceGame.swift in Sources */,
 				C516C79B27594AF00038AB8A /* Forest.swift in Sources */,
+				76C6818130D965A200F3DDC2 /* ShovelMap.swift in Sources */,
 				C516C7D527594EA10038AB8A /* DayEight2020.swift in Sources */,
 				C516C8432759587B0038AB8A /* DaySeventeen2020.swift in Sources */,
 				C516C86D275959770038AB8A /* SatelliteImageTile.swift in Sources */,
@@ -3217,6 +3240,7 @@
 				C516C833275958390038AB8A /* TicketScanner.swift in Sources */,
 				C516C794275949F30038AB8A /* DayTwo2020.swift in Sources */,
 				C55F08682776C91500EEEFA2 /* DiceGame.swift in Sources */,
+				76C6817D30D8DB7500F3DDC2 /* Day7_2026.swift in Sources */,
 				760638D42D0F81A900C3B16A /* Day14_2024Tests.swift in Sources */,
 				76C141A429459A1E00795D93 /* DayEleven2022.swift in Sources */,
 				76C1417E2940E15A00795D93 /* DaySeven2022Tests.swift in Sources */,
@@ -3257,6 +3281,8 @@
 				76BA9CED2B1B6EB100D12FA3 /* CubeGame.swift in Sources */,
 				C55F0843276CC56D00EEEFA2 /* TrickShot.swift in Sources */,
 				7675FA892D032C6F00ED1F41 /* GuardPatrol.swift in Sources */,
+				76C6818030D965A200F3DDC2 /* ShovelMap.swift in Sources */,
+				76C6818330D9AE9D00F3DDC2 /* DeySeven2026Tests.swift in Sources */,
 				C55F086D2779FE1300EEEFA2 /* DayTwentyTwo2021.swift in Sources */,
 				C516C790275949F30038AB8A /* PasswordPolicy.swift in Sources */,
 				76C1416B293E1F1100795D93 /* DayFive2022.swift in Sources */,
