@@ -160,6 +160,7 @@ enum AdventYear: String, CaseIterable, Identifiable {
                 Day5_2026(),
                 Day6_2026(),
                 Day7_2026(),
+                Day8_2026(),
             ]
         }
     }
