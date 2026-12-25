@@ -22,29 +22,34 @@ struct DeySeven2026Tests {
         """
 
     @Test func parsingInstructions() async throws {
-        let instructions = day.parse(sampleInput)
+        let shovelMap = await ShovelMap(input: sampleInput)
+        await shovelMap.parseInput()
+        let instructions = shovelMap.instructions
+        
         #expect(instructions.count == 8)
 
-        let atInst = try #require(instructions["A"])
-        #expect(atInst == .at(coordinate: Coordinate(x: 10606, y: 13707)))
+        let atInst = try #require(instructions["A"]?.first)
+        #expect(atInst == .at(loc: "A", coordinate: Coordinate(x: 10606, y: 13707)))
 
-        var offsetInst = try #require(instructions["B"])
-        #expect(offsetInst == .offset(delta: Coordinate.GridDelta(x: 17, y: -161), a: "A"))
+        var offsetInst = try #require(instructions["B"]?.first)
+        #expect(offsetInst == .offset(loc: "B", delta: Coordinate.GridDelta(x: 17, y: -161), a: "A"))
 
-        offsetInst = try #require(instructions["C"])
-        #expect(offsetInst == .offset(delta: Coordinate.GridDelta(x: -91, y: 60), a: "D"))
+        offsetInst = try #require(instructions["C"]?.first)
+        #expect(offsetInst == .offset(loc: "C", delta: Coordinate.GridDelta(x: -91, y: 60), a: "D"))
 
-        let betweenInst = try #require(instructions["D"])
-        #expect(betweenInst == .between(a: "E", b: "B"))
+        let betweenInst = try #require(instructions["D"]?.first)
+        #expect(betweenInst == .between(loc: "D", a: "E", b: "B"))
     }
 
     @Test func parsingFullInstructions() async throws {
-        let instructions = day.parse(day.defaultInput)
+        let shovelMap = await ShovelMap(input: day.defaultInput ?? "")
+        await shovelMap.parseInput()
+        let instructions = shovelMap.instructions
         #expect(instructions.count == 614)
     }
 
     @Test func testInstructionBetween() async throws {
-        let shovelMap = await ShovelMap(instructions: [:])
+        let shovelMap = await ShovelMap(input: "")
         // D is between E and B
         // E = 10379,13888
         let e = Coordinate(x: 10379, y: 13888)
@@ -55,7 +60,7 @@ struct DeySeven2026Tests {
     }
 
     @Test func testInstructionOffset() async throws {
-        let shovelMap = await ShovelMap(instructions: [:])
+        let shovelMap = await ShovelMap(input: "")
         // B is +17,-161 from A
         // A = 10606,13707
         let a = Coordinate(x: 10606, y: 13707)
@@ -77,10 +82,10 @@ struct DeySeven2026Tests {
 //        let answer = try #require(day.partTwo(input: sampleInput) as? Int)
 //        #expect(answer == 193050)
 //    }
-//
+
 //    @Test func testPartTwo() async throws {
-//        let answer = try await #require(day.run(part: 2) as? Int)
-//        #expect(answer == 25145320)
+//        let answer = try await #require(day.run(part: 2) as? String)
+//        #expect(answer == "1,2")
 //    }
 
 }

@@ -87,7 +87,7 @@ struct Day6_2026: AdventDay {
             } else {
                 let mirrored = grid.mirror()
                 if test(grid: mirrored, d12: oneTwoDelta, d13: oneThreeDelta) {
-                    foundMatch
+                    foundMatch = true
                 }
             }
 
